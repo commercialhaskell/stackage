@@ -85,9 +85,9 @@ BINDIR=$(cd $WORKDIR/bin ; pwd)
 cd $BINDIR
 rm -f curator stack -- *.bz2
 
-CURATOR_COMMIT=commit-57858287bcb07f57810b7967deb52f6033fbe322
+CURATOR_COMMIT=commit-8ff8eb9e17bf83e46527ee4dac4f632b5657ce81
 if [ $SHORTNAME = 'nightly' ]; then
-    CURATOR_COMMIT=commit-8ff8eb9e17bf83e46527ee4dac4f632b5657ce81
+    CURATOR_COMMIT=commit-f52e3653ab8bcf9513e48a2caf2b51f63f2a5f64
 fi
 
 curl -L "https://github.com/commercialhaskell/curator/releases/download/$CURATOR_COMMIT/curator.bz2" | bunzip2 > curator
