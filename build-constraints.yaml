@@ -1569,19 +1569,26 @@ packages:
         - uri-encode
 
     "Simon Michael <simon@joyful.com> @simonmichael":
-        - quickbench
-        - regex-compat-tdfa
-        - shelltestrunner
-        # The hledger project aims to keep the latest release of the core
-        # "hledger-lib" and "hledger" packages in stackage nightly at all times.
-        # When other hledger-* packages (or minor non-hledger packages) have
-        # incompatible bounds, we would prefer they be disabled temporarily,
-        # rather than disabling the latest hledger-lib and hledger.
+        #######################################################################
+        #
+        #                      HLEDGER PACKAGE POLICY
+        #
+        # When third-party hledger-* packages don't yet support the latest
+        # hledger, please don't set bounds on the core hledger packages below;
+        # instead disable those other packages until they are updated.
+        # The core packages (hledger and hledger-lib especially) are the
+        # priority; we always want their latest version in stackage nightly.
+        # Thanks! --Simon, hledger project leader
         # (#3494/closed, #5779/closed)
+        #
+        #######################################################################
         - hledger
         - hledger-lib
         - hledger-ui
         - hledger-web
+        - quickbench
+        - regex-compat-tdfa
+        - shelltestrunner
 
     "Aaron Allen <aaronallen8455@gmail.com> @aaronallen8455":
         - breakpoint
