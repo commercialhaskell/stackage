@@ -2477,6 +2477,9 @@ packages:
         - system-argv0
         - markdown-unlit
 
+    "Brian McKenna <brian@brianmckenna.org> @puffnfresh":
+        - jwt
+
     "Sven Bartscher sven.bartscher@weltraumschlangen.de @kritzefitz":
         - setlocale
 
@@ -5433,6 +5436,7 @@ packages:
 
     "Max Ulidtko <ulidtko@gmail.com> @ulidtko":
         - cabal-doctest
+        - cryptostore
 
     "Daniel Vianna <dmlvianna@gmail.com @dmvianna":
         - csv-conduit
@@ -7932,6 +7936,9 @@ packages:
         - unix-time < 0.6.0
         - network-run < 0.7.0
 
+        # https://github.com/commercialhaskell/stackage/pull/8210
+        - cryptostore < 0.6.0.0
+
         # https://github.com/commercialhaskell/stackage/issues/8131
         - nonempty-containers < 0.4
 
@@ -8132,6 +8139,11 @@ package-flags:
       bcrypt: true
       pbkdf2: true
       scrypt: true
+
+    jwt:
+      use_crypton: true
+    cryptostore:
+      use_crypton: true
 
     # https://github.com/commercialhaskell/stackage/issues/7461
     hashable:
