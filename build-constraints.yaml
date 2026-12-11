@@ -3730,7 +3730,7 @@ packages:
         - text-rope
         - data-array-byte
         - text-builder-linear
-        - hie-bios
+        - hie-bios < 0.22 # https://github.com/commercialhaskell/stackage/issues/8196
         - infinite-list
         - regression-simple
         - tasty-bench-fit
@@ -5692,7 +5692,7 @@ packages:
         - ghc-paths
         - ghc-prof
         - ghc-tcplugin-api
-        - ghcide < 0 # needs hie-bios < 0.22
+        - ghcide
         - ghcjs-dom
         - ghcjs-dom-jsaddle
         - git-lfs
@@ -5706,7 +5706,7 @@ packages:
         - harp
         - hashable
         - haskell-gi-overloading
-        - haskell-language-server < 0 # needs hie-bios < 0.22
+        - haskell-language-server
         - haskell-src-exts
         - haskell-src-exts-simple
         - haskoin-store-data
@@ -5723,7 +5723,7 @@ packages:
         - hlibgit2
         - hls-graph
         - hls-plugin-api
-        - hls-test-utils < 0 # needs hie-bios < 0.22
+        - hls-test-utils
         - hmatrix
         - hmatrix-gsl
         - hmatrix-special
@@ -7992,6 +7992,9 @@ packages:
         - modern-uri < 1.0
         - mmark < 0.1.0.1
         - mmark-ext < 0.3.0.1
+
+        # https://github.com/haskell/haskell-language-server/pull/5207
+        - hlint < 3.11
     # end of Stackage upper bounds
 # end of packages
 
@@ -8949,6 +8952,9 @@ skipped-tests:
     - haddock-library # tried haddock-library-1.11.0, but its *test-suite* requires tree-diff ^>=0.2 || ^>=0.3 and the snapshot contains tree-diff-0.4.1
     - hal # tried hal-1.1, but its *test-suite* requires hedgehog >=1.0.3 && < 1.5 and the snapshot contains hedgehog-1.7
     - hashing # tried hashing-0.1.1.0, but its *test-suite* requires the disabled package: cryptonite
+    - haskell-language-server # tried haskell-language-server-2.15.0.0, but its *test-suite* requires ghc-exactprint >=1.14.1.0 and the snapshot contains ghc-exactprint-1.12.1.0
+    - haskell-language-server # tried haskell-language-server-2.15.0.0, but its *test-suite* requires the disabled package: stan
+    - haskell-language-server # tried haskell-language-server-2.15.0.0, but its *test-suite* requires the disabled package: trial
     - haskey-mtl # tried haskey-mtl-0.3.1.0, but its *test-suite* requires lens >=4.12 && < 5 and the snapshot contains lens-5.3.6
     - haskey-mtl # tried haskey-mtl-0.3.1.0, but its *test-suite* requires text >=1.2 && < 2 and the snapshot contains text-2.1.4
     - hasktorch # tried hasktorch-0.2.2.0, but its *test-suite* requires doctest >=0.16.0.1 && < 0.25 and the snapshot contains doctest-0.25.0.2
