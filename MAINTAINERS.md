@@ -106,7 +106,7 @@ We typically use fairly long windows before disabling packages, but it
 is decided on a case-by-case basis.
 
 * If restrictive version bounds are the only problem, we will give
-  maintainers at least a week to respond.
+  maintainers over 2 weeks to respond.
 * If there are real breaking changes, the curator team will retain
   more discretion on how long a window to give before dropping
   packages.
@@ -115,10 +115,21 @@ is decided on a case-by-case basis.
 * There are rare cases where an upper bound or build failure are hard
   to deal with so then we may disable
 
-**NOTE** Previously we had stricter time limits, but we decided to
-remove that: Anyone is free to add a package to Stackage regardless of
+**NOTE** Anyone is free to add a package to Stackage regardless of
 responsiveness guarantees. However, as stated above, we may elect to
-temporarily remove a package if it is not updated in a timely manner.
+temporarily disable a package if it is not updated in a timely manner.
+
+## New trial approach to dealing with long term upper bounds
+
+In order to avoid having important libraries held back for long extended periods of many months (a worst case example is [microlens-0.5](https://github.com/commercialhaskell/stackage/issues/7851) which took more than 1 year!) we are going to adjust our stance slightly by trying the following new process policy at the Curator team's discretion:
+
+0. Stackage issue gets opened with new bounds issue affecting other packages
+1. After 2-3 weeks, if no upstream response, file upstream issues if not done already, for all packages that need changing or revising. This can be done by anyone interested of course, and earlier is encouraged if they wish. This is the _initial waiting period_.
+2. No sooner than than 2-3 weeks after the _initial waiting period_ at least and after *all* upstream issues have been filed (whichever is later), the Stackage team can at their discretion take action to remove packages blocking the issue, but this should be done sensitively minimize damage. For every large issues (e.g. aeson-2.3) we will hold off until after the next LTS branching, and in exceptional cases (e.g. tagged-0.9) even longer. The Stackage Curator team will have the final say in these matters, but contributors are welcome to remind us about packages that are stuck for too long. At very least maintainers must be directly informed their package is being removed (e.g. a github commit notification to their upstream issue is sufficient for this). The community and curators should engage with upstream to encourage them to take action wherever possible.
+3. Upstream maintainers need to understand that we cannot give special treatment to any particular packages: we strive to both have a broad set of packages in Stackage (including ones without an official downstream Stackage "maintainer") and while also trying to have current package versions available in Nightly as far as possible.
+4. Particular as we approach the time to branch a new LTS, we will become more conservative with package removals: they should be done earlier in the development cycle as far as possible not at the end in the last minute.
+
+_Based on experience we will tweak or revise these rules as needed to improve them to be more workable and realistic_
 
 ## Understanding stackage issues
 
