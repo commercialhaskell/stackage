@@ -3,7 +3,7 @@ team who maintain the Stackage project itself - should be doing on a regular bas
 Curation activities are mostly automated, and do not take up a significant amount of time.
 The following is the current list of curators, in alphabetical order:
 
-* Adam Bergmark (@bergmark)
+* Adam Bergmark (@bergmark, inactive)
 * Alexey Zabelin (@alexeyzab)
 * Andreas Ländle (@alaendle)
 * Dan Burton (@danburton)
