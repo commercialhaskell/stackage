@@ -1,7 +1,7 @@
-ghc-major-version: "9.12"
+ghc-major-version: "9.14"
 
 # new curator is supposed to use exact GHC version
-ghc-version: "9.12.5"
+ghc-version: "9.14.2"
 
 # This affects which version of the Cabal file format we allow. We
 # should ensure that this is always no greater than the version
@@ -953,7 +953,6 @@ packages:
         - authenticate
         - html-conduit
         - authenticate-oauth
-        - yesod-auth < 0 # https://github.com/yesodweb/yesod/issues/1925
         - yesod-bin
         - yesod-eventsource
         - yesod-gitrepo
@@ -1845,7 +1844,7 @@ packages:
         - snowflake
 
     "Leza M. Lutonda <lemol-c@hotmail.com> @lemol":
-        - HaskellNet < 0 # https://github.com/qnikst/HaskellNet/issues/125
+        - HaskellNet
         - HaskellNet-SSL
 
     "Tristan de Cacqueray <tdecacqu@redhat.com> @tristanC":
@@ -1894,6 +1893,7 @@ packages:
         - libffi
         - cairo
         - gio
+        - glib
         - pango
         - gtk3
         - ghcjs-codemirror
@@ -3128,7 +3128,7 @@ packages:
         - path-io
         - req
         - req-conduit
-        - stache < 2.4.0 # https://github.com/commercialhaskell/stackage/issues/8046
+        - stache
         - tagged-identity
         - text-metrics
         - tilia
@@ -3637,6 +3637,7 @@ packages:
         - gi-soup
         - gi-soup3
         - gi-vte
+        - gi-wireplumber
         - gi-xlib
 
     "Brandon Simmons <brandon.m.simmons@gmail.com> @jberryman":
@@ -3717,6 +3718,7 @@ packages:
         - temporary-ospath
         - from-text
         - hyperfunctions
+        - zlib
 
     "Ashley Yakeley <ashley@semantic.org> @AshleyYakeley":
         - countable
@@ -4810,7 +4812,7 @@ packages:
         - gtk-strut
         - rate-limit
         - status-notifier-item
-        - taffybar < 7.2
+        - taffybar
         - time-units
         - xml-helpers
         - xdg-desktop-entry
@@ -5033,6 +5035,7 @@ packages:
 
     "Artem Pelenitsyn <a@pelenitsyn.top> @ulysses4ever":
         - BNFC-meta
+        - Cabal-hooks
         - alex-meta
         - happy-meta
         - liquidhaskell
@@ -5259,7 +5262,7 @@ packages:
         - pantry
         - project-template
         - rio-prettyprint
-        - stack < 9 && <0 # https://github.com/commercialhaskell/stack/issues/6954
+        - stack < 9
         - static-bytes
         - time-hourglass
 
@@ -5656,6 +5659,7 @@ packages:
         - generic-arbitrary
         - generically
         - generics-sop-lens
+        - geojson
         - ghc-byteorder
         - ghc-compact
         - ghc-events
@@ -5858,7 +5862,7 @@ packages:
         - raw-strings-qq
         - readable
         - recv
-        - reflex < 0.10 # https://github.com/commercialhaskell/stackage/issues/8180
+        - reflex
         - reflex-dom-core
         - reflex-fsnotify
         - reflex-gadt-api
@@ -5916,6 +5920,7 @@ packages:
         - strict
         - strict-lens
         - strict-list
+        - strict-stm
         - string-qq
         - string-variants
         - stringable
@@ -6016,10 +6021,9 @@ packages:
         - xml-conduit-writer
         - xml-types
         - xss-sanitize
-        - yesod-core < 1.7 # https://github.com/commercialhaskell/stackage/issues/8045
+        - yesod-core
         - yesod-form
         - yesod-persistent
-        - zlib
         - zlib-bindings
         - zlib-clib
 
@@ -6093,8 +6097,6 @@ packages:
         - fingertree-psqueue < 0 # 0.3 compile fail
         - hastache < 0 # 0.6.1 bounds
         - heart-core < 0 # 0.3.2 compile fail, deprecated
-        - hnix < 0 # 0.17.0 #6271/closed
-        - hnix-store-core < 0 # 0.8.0.0 #6271 https://github.com/haskell-nix/hnix-store/issues/317
         - hsp < 0 # old
         - jni < 0 # deprecated
         - json-builder < 0 # 0.3 bounds
