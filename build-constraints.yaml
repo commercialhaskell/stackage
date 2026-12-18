@@ -4738,11 +4738,13 @@ packages:
         - murmur3
         - nqe
         - secp256k1-haskell
-        - rocksdb-haskell
         - rocksdb-haskell-jprupp
         - rocksdb-query
         - haskoin-core
-        - podman-test
+        - statsd-rupp
+        - testbed
+        - warpy
+        - warpy-server
 
     "asakamirai <asakamirai_hackage@towanowa.net> @asakamirai":
         - kazura-queue
@@ -5726,7 +5728,6 @@ packages:
         - haskell-language-server
         - haskell-src-exts
         - haskell-src-exts-simple
-        - haskoin-store-data
         - hasktorch
         - hasql-dynamic-statements
         - hasql-implicits
@@ -5954,7 +5955,6 @@ packages:
         - stateref
         - static-canvas
         - statistics
-        - statsd-rupp
         - step-function
         - stm-delay
         - storable-complex
@@ -7680,10 +7680,6 @@ packages:
         # https://github.com/commercialhaskell/stackage/issues/8192
         - insert-ordered-containers < 0.4
 
-        # https://github.com/commercialhaskell/stackage/issues/8197
-        # https://github.com/commercialhaskell/stackage/issues/8205
-        - secp256k1-haskell < 3.1
-
         # https://github.com/commercialhaskell/stackage/issues/8201
         - ghc-paths < 0.1.0.13
 
@@ -7752,9 +7748,6 @@ packages:
         - pandoc-cli < 3.15
         - pandoc-lua-engine < 0.5.5
 
-        # https://github.com/commercialhaskell/stackage/issues/8236
-        - haskoin-core < 4.0
-
         # https://github.com/DataHaskell/dataframe/issues/249
         - dataframe-core < 2.8.2.1
         - dataframe-operations < 2.8.2.2
@@ -7767,6 +7760,9 @@ packages:
 # NB: These flags are shipped to users, ie used in snapshots (#7438):
 # as such we should prefer to use the upstream defaults as far as possible
 package-flags:
+    secp256k1-haskell:
+        ellswift: false # the build machine has libsecp256k1 0.2.0, without ElligatorSwift
+
     shroom:
         online: false # only switches off the test suites that call DuckDuckGo and Wikipedia
 
@@ -7971,7 +7967,6 @@ expected-test-failures:
     - primitive-unlifted # 2.2.0.0 https://github.com/haskell-primitive/primitive-unlifted/issues/47
     - protobuf # 0.2.1.4
     - record-wrangler # 0.1.1.0
-    - rocksdb-haskell # 1.0.1 linking problems with Ubuntu 24.2
     - say # 0.1.0.1 https://github.com/fpco/say/issues/5
     - secp256k1-haskell # #5948/closed
     - serialise # 0.2.6.1 https://github.com/well-typed/cborg/issues/344
@@ -8034,7 +8029,7 @@ expected-test-failures:
     - ghc-typelits-extra # 0.4.8 https://github.com/clash-lang/ghc-typelits-extra/issues/60
     - ghc-typelits-natnormalise # 0.7.11 https://github.com/clash-lang/ghc-typelits-natnormalise/issues/89
     - granite # 0.6.0.0 https://github.com/mchav/granite/issues/17
-    - haskoin-core # 3.0.0 https://github.com/commercialhaskell/stackage/pull/8189
+    - haskoin-core # 4.0.0 the tests start Bitcoin nodes and Valkey in Podman
     - hinotify # 0.4.2 https://github.com/kolmodin/hinotify/issues/38
     - hsexif # 0.6.1.10 Missing test file
     - http3 # 0.1.5 https://github.com/kazu-yamamoto/http3/issues/53
@@ -8062,6 +8057,7 @@ expected-test-failures:
     - symbolize # 1.0.3.1 https://github.com/Qqwy/haskell-symbolize/issues/12
     - tar-conduit # https://github.com/snoyberg/tar-conduit/issues/33
     - tasty-autocollect # 0.4.4
+    - testbed # 0.3.1 the tests start services in Podman and Nix
     - uri-templater # 1.0.0.1 https://github.com/iand675/uri-templater/issues/18
     - validation # 1.2.2 [Cabal-8123] Use of GHC's environment variable GHC_PACKAGE_PATH is incompatible with Cabal.
     - vary # 0.1.1.3 doctest-0.4
@@ -8958,7 +8954,6 @@ skipped-tests:
     - ghci4luatex
     - hackage-security
     - hakyll
-    - haskoin-store-data
     - http-media
     - integer-conversion
     - ogma-core
