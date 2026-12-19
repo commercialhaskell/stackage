@@ -1,4 +1,4 @@
-FROM ubuntu:24.04
+FROM ubuntu:26.04
 
 ENV HOME=/home/stackage
 ENV LANG=en_US.UTF-8
@@ -16,7 +16,8 @@ COPY docker/04-cleanup.sh /tmp/04-cleanup.sh
 RUN /tmp/04-cleanup.sh && rm /tmp/04-cleanup.sh
 
 # Include file path
-ENV CPATH=/usr/lib/jvm/java-8-openjdk-amd64/include:/usr/lib/jvm/java-8-openjdk-amd64/include/linux:/usr/lib/llvm-3.7/include
+# (versions removed to prove that this should be dropped in the future)
+ENV CPATH=/usr/lib/jvm/java-openjdk-amd64/include:/usr/lib/jvm/java-openjdk-amd64/include/linux:/usr/lib/llvm/include
 
 # Download libtorch into mounted work volume (so that artifact is shared on rebuilds)
 ENV LIBTORCH_HOME=/home/curators/work/libtorch
