@@ -139,6 +139,7 @@ apt-get install -y \
     libusb-1.0-0-dev \
     libvte-2.91-dev \
     libwebkit2gtk-4.1-dev \
+    libwireplumber-0.5-dev \
     libxau-dev \
     libxml2-dev \
     libxrandr-dev \
@@ -181,4 +182,5 @@ apt-get install -y \
     xclip \
     zip \
     zlib1g-dev \
-    zsh
+    zsh \
+    zstd
