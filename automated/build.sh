@@ -194,21 +194,12 @@ docker run $ARGS_UPLOAD -e "CURATOR_AWS_OPTIONS=--only-show-errors" $IMAGE /bin/
 LANG=C date
 
 case $TARGET in
-    lts-22.*) ;;
     lts-23.*) ;;
+    lts-24.*) ;;
     *)
         docker run $ARGS_UPLOAD $IMAGE curator hackage-distro --target $TARGET
         ;;
 esac
-
-# Build and push docker image fpco/stack-build & fpco/stack-build-small for current release
-
-if [ $SHORTNAME = "lts" ]
-then
-    $ROOT/dockerfiles/build.sh $TARGET
-    $ROOT/dockerfiles/build.sh --push $TARGET
-    $ROOT/dockerfiles/build.sh --push --small $TARGET
-fi
 
 echo -n "Completed at "
 LANG=C date

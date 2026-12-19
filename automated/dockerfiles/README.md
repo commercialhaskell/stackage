@@ -1,7 +1,11 @@
 dockerfiles/stack-build
 =======================
 
-Build [ghcr.io/commercialhaskell/stackage/build](https://github.com/commercialhaskell/stackage/pkgs/container/stackage%2Fbuild) Docker images.
+This is *obsolete* now and `build.sh` is no longer run from `../build.sh`.
+
+Replaced by [ghcr.io/commercialhaskell/stackage/build](https://github.com/commercialhaskell/stackage/pkgs/container/stackage%2Fbuild) container images.
+
+----
 
 Usage
 -----
