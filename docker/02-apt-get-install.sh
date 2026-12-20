@@ -15,6 +15,7 @@ apt-get update
 apt-get install -y \
     apt-transport-https \
     build-essential \
+    clang \
     cmake \
     coinor-libclp-dev \
     curl \
@@ -42,7 +43,6 @@ apt-get install -y \
     libbrotli-dev \
     libbz2-dev \
     libcairo2-dev \
-    libclang-14-dev \
     libcurl4-openssl-dev \
     libcwiid-dev \
     libdbusmenu-glib-dev \
