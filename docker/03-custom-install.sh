@@ -31,7 +31,7 @@ rm -f $PROTOC_ZIP
 
 # Install librdkafka (Apache Kafka C/C++ library)
 curl -fsSL https://packages.confluent.io/deb/6.1/archive.key -o /etc/apt/keyrings/confluent.asc
-add-apt-repository -y "deb [signed-by=/etc/apt/keyrings/confluent.asc] https://packages.confluent.io/deb/6.1 stable main"
+echo "deb [signed-by=/etc/apt/keyrings/confluent.asc] https://packages.confluent.io/deb/6.1 stable main" > /etc/apt/sources.list.d/confluent.list
 apt-get update && apt install -y librdkafka-dev
 
 # Install z3, for grisette test suite
