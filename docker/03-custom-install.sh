@@ -10,10 +10,6 @@ export DEBIAN_FRONTEND=noninteractive
 
 locale-gen en_US.UTF-8
 
-# upstream ghc still defaults to ld.gold (though we should really switch to ld.bfd)
-update-alternatives --install "/usr/bin/ld" "ld" "/usr/bin/ld.gold" 20
-update-alternatives --install "/usr/bin/ld" "ld" "/usr/bin/ld.bfd" 10
-
 # # Add JDK to system paths.
 # echo "/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/amd64/server" > /etc/ld.so.conf.d/openjdk.conf \
 #     && ldconfig
