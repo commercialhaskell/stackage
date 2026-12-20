@@ -23,7 +23,6 @@ apt-get install -y \
     erlang \
     freeglut3-dev \
     freetds-dev \
-    fsharp \
     g++ \
     gawk \
     gir1.2-javascriptcoregtk-4.1 \
@@ -85,7 +84,6 @@ apt-get install -y \
     liblapack-dev \
     libleveldb-dev \
     liblmdb-dev \
-    liblz4-tool \
     liblzma-dev \
     liblua5.4-dev \
     libmagic-dev \
@@ -108,7 +106,6 @@ apt-get install -y \
     libpapi-dev \
     libpcap0.8-dev \
     libpcre2-dev \
-    libpcre3-dev \
     libpipewire-0.3-dev \
     libportmidi-dev \
     libpq-dev \
@@ -149,9 +146,9 @@ apt-get install -y \
     libzip-dev \
     libzmq3-dev \
     libzstd-dev \
-    llvm-14 \
-    llvm-15 \
+    llvm \
     locales \
+    lz4 \
     m4 \
     meson \
     minisat \
