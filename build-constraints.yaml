@@ -863,7 +863,7 @@ packages:
         - wire-streams
         - binary-parsers
         - binary-ieee754
-        - word24
+        - word24 < 0 # 2.0.1 -- compile fail
         - mysql-haskell
         - mysql-haskell-openssl
         - data-has
@@ -1744,7 +1744,7 @@ packages:
         - hvect
         - reroute
         - users
-        - users-persistent
+        - users-persistent < 0 # 0.5.0.2 -- compile fail
         - users-test
         - validate-input
         - blaze-bootstrap
@@ -2454,7 +2454,7 @@ packages:
         - hmatrix-repa
 
     "Noam Lewis <jones.noamle@gmail.com> @sinelaw":
-        - xml-to-json
+        - xml-to-json < 0 # 2.0.1 compile fail aeson 2.0
         - xml-to-json-fast
         - wl-pprint
         # not a maintainer
@@ -2601,7 +2601,7 @@ packages:
         - unfoldable-restricted
         - urlpath
         - wai-transformers
-        - websockets-rpc
+        - websockets-rpc < 0 # 0.7.0 -- compile fail
         - websockets-simple
         - webpage
         - ws
@@ -2755,7 +2755,7 @@ packages:
         - dublincore-xml-conduit
         - opml-conduit
         - timerep
-        - xml-conduit-parse
+        - xml-conduit-parse < 0 # 0.3.1.2 -- compile fail
 
     "chessai <chessai1996@gmail.com> @chessai":
         - streaming
@@ -3453,7 +3453,7 @@ packages:
         - x11-xim
         - X11-xft
         - Imlib
-        - xturtle
+        - xturtle < 0 # 0.2.0.0 xft -- compile fail
         - gluturtle < 0 # 0.0.58.1 -- compile fail
         - papillon
         - zasni-gerna
@@ -6106,13 +6106,7 @@ packages:
     # it's clear that they must be built if we want to confirm that
     # they are working.
     "Compilation failures":
-        - users-persistent < 0 # 0.5.0.2 -- compile fail
         - wai-predicates < 0 # 1.0.0 -- compile fail
-        - websockets-rpc < 0 # 0.7.0 -- compile fail
-        - word24 < 0 # 2.0.1 -- compile fail
-        - xml-conduit-parse < 0 # 0.3.1.2 -- compile fail
-        - xml-to-json < 0 # 2.0.1 compile fail aeson 2.0
-        - xturtle < 0 # 0.2.0.0 xft -- compile fail
         - yeshql-hdbc < 0 # 4.2.0.0 -- compile fail
 
     # See "Large scale enabling/disabling of packages" in CURATORS.md for how to manage this section.
@@ -9092,7 +9086,6 @@ expected-test-failures:
     - sydtest-wai # epollControl does not exist. Stackage server issue?
     - tasty-papi # Exception: PAPI: Failed to add counter TOT_INS: Permission level does not permit operation [-15]
     - testcontainers # docker: readCreateProcessWithExitCode: posix_spawnp: does not exist (No such file or directory)
-    - users-persistent # sqlite
     - users-postgresql-simple # PostgreSQL
     - wai-cors # PhantomJS
     - wai-middleware-delegate # Access to httpbin.org is unreliable (at the moment 504 Gateway Time-out).
