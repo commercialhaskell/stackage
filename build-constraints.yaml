@@ -1632,7 +1632,7 @@ packages:
         - kind-apply
         - kind-generics
         - kind-generics-th
-        - simplistic-generics
+        - simplistic-generics < 0 # 2.0.0 -- compile fail
         - wl-pprint
         - AC-Angle
         - language-protobuf
@@ -4918,7 +4918,7 @@ packages:
         - brillo-rendering
 
     "Rickey Visinski <rickeyvisinski+hs@gmail.com> @rickeyski":
-        - slack-api
+        - slack-api < 0 # 0.12 -- compile fail
 
     "Dobromir Nikolov <dnikolovv@hotmail.com> @dnikolovv":
         - it-has
@@ -6106,8 +6106,6 @@ packages:
     # it's clear that they must be built if we want to confirm that
     # they are working.
     "Compilation failures":
-        - simplistic-generics < 0 # 2.0.0 -- compile fail
-        - slack-api < 0 # 0.12 -- compile fail
         - stm-stats < 0 # 0.2.0.0 -- compile fail
         - sum-type-boilerplate < 0 # 0.1.1 -- compile fail
         - swagger < 0 # 0.3.0 compile fail aeson 2.0
@@ -9098,7 +9096,6 @@ expected-test-failures:
     - serversession-backend-persistent # persistent, see https://github.com/commercialhaskell/stackage/pull/6655#issuecomment-1198868074
     - serversession-backend-redis # redis
     - shake # Needs ghc on $PATH with some installed haskell packages
-    - slack-api # needs api key https://github.com/commercialhaskell/stackage/pull/5345
     - sourcemap # requires npm installed packages
     - squeal-postgresql # ConnectionException "LibPQ.exec", https://github.com/commercialhaskell/stackage/issues/7108
     - stakhanov # needs a local PostgreSQL server with the PGMQ extension enabled
