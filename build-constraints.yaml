@@ -5870,9 +5870,6 @@ packages:
         - xml-conduit-writer
         - xml-types
         - xss-sanitize
-        - yesod-core
-        - yesod-form
-        - yesod-persistent
         - zlib-bindings
         - zlib-clib
 
@@ -8164,11 +8161,9 @@ packages:
         - yesod-auth-oauth2 < 0 # tried yesod-auth-oauth2-0.8.0.0, but its *library* requires the disabled package: memory
         - yesod-auth-oauth2 < 0 # tried yesod-auth-oauth2-0.8.0.0, but its *library* requires the disabled package: yesod-auth
         - yesod-bin < 0 # tried yesod-bin-1.6.2.4, but its *executable* requires tar >=0.4 && < 0.7 and the snapshot contains tar-0.7.2.0
-        - yesod-core < 0 # tried yesod-core-1.7.0.0, but its *library* requires the disabled package: memory
         - yesod-csp < 0 # tried yesod-csp-0.3.0.0, but its *library* requires template-haskell >=2.19.0 && < 2.24 and the snapshot contains template-haskell-2.24.0.0
         - yesod-csp < 0 # tried yesod-csp-0.3.0.0, but its *library* requires yesod-core >=1.6.25 && < 1.7 and the snapshot contains yesod-core-1.7.0.0
         - yesod-eventsource < 0 # tried yesod-eventsource-1.6.0.2, but its *library* requires the disabled package: yesod-core
-        - yesod-form < 0 # tried yesod-form-1.7.11, but its *library* requires the disabled package: yesod-core
         - yesod-form-bootstrap4 < 0 # tried yesod-form-bootstrap4-3.0.1.1, but its *library* requires the disabled package: yesod-core
         - yesod-form-richtext < 0 # tried yesod-form-richtext-0.1.0.2, but its *library* requires yesod-core >=1.4 && < 1.5 and the snapshot contains yesod-core-1.7.0.0
         - yesod-form-richtext < 0 # tried yesod-form-richtext-0.1.0.2, but its *library* requires yesod-form >=1.4.4.1 && < 1.5 and the snapshot contains yesod-form-1.7.11
@@ -8183,7 +8178,6 @@ packages:
         - yesod-newsfeed < 0 # tried yesod-newsfeed-1.7.0.1, but its *library* requires the disabled package: yesod-core
         - yesod-page-cursor < 0 # tried yesod-page-cursor-2.0.1.0, but its *library* requires the disabled package: yesod-core
         - yesod-paginator < 0 # tried yesod-paginator-1.1.2.2, but its *library* requires the disabled package: yesod-core
-        - yesod-persistent < 0 # tried yesod-persistent-1.6.0.9, but its *library* requires the disabled package: yesod-core
         - yesod-recaptcha2 < 0 # tried yesod-recaptcha2-1.0.2.1, but its *library* requires the disabled package: yesod-core
         - yesod-routes-flow < 0 # tried yesod-routes-flow-3.0.0.2, but its *library* requires the disabled package: yesod-core
         - yesod-sitemap < 0 # tried yesod-sitemap-1.6.0.1, but its *library* requires the disabled package: yesod-core
@@ -8722,8 +8716,6 @@ expected-test-failures:
     - websockets
     - what4 # Missing cvc4 and cvc5 - cvc5 is not available for ubuntu 22.04 https://github.com/GaloisInc/what4/issues/262
     - yesod-auth-hashdb # 1.7.1.7
-    - yesod-core
-    - yesod-persistent # 1.6.0.8
     - yesod-test # 1.6.23
 
     # Missing test files in sdist
@@ -9048,7 +9040,6 @@ skipped-tests:
     - prettyprinter-ansi-terminal # via random, doctest, https://github.com/commercialhaskell/stackage/issues/7493
     - vector # doctest
     - vector-binary-instances
-    - yesod-form # 1.7.10 https://github.com/yesodweb/yesod/issues/1928
 
     # See "Large scale enabling/disabling of packages" in CURATORS.md for how to manage this section.
     #
@@ -10191,7 +10182,6 @@ skipped-benchmarks:
     - vectortiles # tried vectortiles-1.5.1, but its *benchmarks* requires microlens ^>=0.4 and the snapshot contains microlens-0.5.0.0
     - wai-middleware-metrics # tried wai-middleware-metrics-0.2.4, but its *benchmarks* requires the disabled package: scotty
     - xeno # tried xeno-0.6, but its *benchmarks* requires the disabled package: bytestring-mmap
-    - yesod-core # tried yesod-core-1.7.0.0, but its *benchmarks* requires the disabled package: gauge
     # End of Benchmark bounds issues
 
     # Quickheck 2.18 https://github.com/commercialhaskell/stackage/issues/7857
